@@ -1,4 +1,5 @@
 <?php
+require_once 'proteger.php';
 require_once 'config.php';//carrega o arquivo de configuração
 require_once 'header.php'; //carrega o cabeçaçho com o menu
 // Não precisa de conecta.php, pois é só um formulário

@@ -1,7 +1,10 @@
 <?php
+require_once 'proteger.php';
 require_once 'config.php';
 require_once 'conecta.php';
 require_once 'header.php';
+
+
 
 // --- [1] Atualização (UPDATE) ---
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {

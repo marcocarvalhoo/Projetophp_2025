@@ -1,3 +1,8 @@
+<?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+?>
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -13,6 +18,14 @@
         <a href="cadastro.php">Cadastrar (Create)</a>
         <a href="seleciona.php">Visualizar (Read)</a>
         <a href="atualiza.php">Atualizar (Update)</a>
+            <?php if (isset($_SESSION['usuario'])): ?>
+            <span>Olá, <?= htmlspecialchars($_SESSION['usuario']) ?>!</span>
+            <a href="logout.php">Sair</a>
+        <?php else: ?>
+            <a href="login.php">Entrar</a>
+        <?php endif; ?>
+
+
        
        <?php if (basename($_SERVER['PHP_SELF']) === 'index.php'): ?>
             <a href="conecta.php" target="_blank" class="teste-btn">Testar Conexão</a>

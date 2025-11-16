@@ -178,3 +178,20 @@ footer {
     border-top-right-radius: 15px;
     margin-top: auto; /* empurra o footer pro fim da tela */
 }
+.menu-right {
+    margin-left: auto;
+}
+
+.btn-login {
+    background-color: #ff6b8e;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #ff416b;
+}
